@@ -1,0 +1,116 @@
+{
+  "environment": "ScriptedLlm, без Gemini API",
+  "state": {
+    "drafts": 1,
+    "feedback": "",
+    "report": "Потрібна перевірка порожнього списку.\n\n- Рядок 2 (medium) — Ділення на нуль. Рекомендація: Окремо обробити порожній список.\n\nСтатус: approved. Чернеток: 1.",
+    "review": {
+      "summary": "Потрібна перевірка порожнього списку.",
+      "findings": [
+        {
+          "line": 2,
+          "severity": "medium",
+          "problem": "Ділення на нуль.",
+          "recommendation": "Окремо обробити порожній список."
+        }
+      ]
+    },
+    "line_count": 2,
+    "numbered_code": "1: def mean(values):\n2:     return sum(values) / len(values)",
+    "draft": {
+      "summary": "Потрібна перевірка порожнього списку.",
+      "findings": [
+        {
+          "line": 2,
+          "severity": "medium",
+          "problem": "Ділення на нуль.",
+          "recommendation": "Окремо обробити порожній список."
+        }
+      ]
+    },
+    "correctness_review": {
+      "comments": []
+    },
+    "maintenance_review": {
+      "comments": []
+    },
+    "verdict": {
+      "decision": "APPROVE",
+      "comments": []
+    },
+    "stop_reason": "approved"
+  },
+  "trace": [
+    {
+      "t": 0.008,
+      "author": "code_review_team",
+      "node": "intake@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 0.042,
+      "author": "author",
+      "node": "author@1",
+      "route": null,
+      "text": "{\"summary\": \"Потрібна перевірка порожнього списку.\", \"findings\": [{\"line\": 2, \"severity\": \"medium\", \"problem\": \"Ділення на нуль.\", \"recommendation\": \"Окремо обробити порожній список.\"}]}"
+    },
+    {
+      "t": 0.045,
+      "author": "code_review_team",
+      "node": "format_check@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 0.05,
+      "author": "correctness",
+      "node": "correctness@1",
+      "route": null,
+      "text": "{\"comments\": []}"
+    },
+    {
+      "t": 0.05,
+      "author": "maintainability",
+      "node": "maintainability@1",
+      "route": null,
+      "text": "{\"comments\": []}"
+    },
+    {
+      "t": 0.052,
+      "author": "code_review_team",
+      "node": "join_reviews@1",
+      "route": null,
+      "text": ""
+    },
+    {
+      "t": 0.054,
+      "author": "reviewer",
+      "node": "reviewer@1",
+      "route": null,
+      "text": "{\"decision\": \"APPROVE\", \"comments\": []}"
+    },
+    {
+      "t": 0.056,
+      "author": "code_review_team",
+      "node": "gate@1",
+      "route": "publish",
+      "text": ""
+    },
+    {
+      "t": 0.058,
+      "author": "code_review_team",
+      "node": "publish@1",
+      "route": null,
+      "text": "Потрібна перевірка порожнього списку.\n\n- Рядок 2 (medium) — Ділення на нуль. Рекомендація: Окремо обробити порожній список.\n\nСтатус: approved. Чернеток: 1."
+    }
+  ],
+  "llm_calls": {
+    "author": 1,
+    "correctness": 1,
+    "maintainability": 1,
+    "reviewer": 1
+  },
+  "tokens": {},
+  "seconds": 0.058
+}

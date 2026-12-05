@@ -1,0 +1,7 @@
+[
+  {"id":"A","source":"def mean(values):\n    return sum(values) / len(values)","expected":"Рядок 2. Порожній список призводить до ділення на нуль."},
+  {"id":"B","source":"def collect(item, bucket=[]):\n    bucket.append(item)\n    return bucket","expected":"Рядок 1. Змінний аргумент за замовчуванням накопичує дані між викликами."},
+  {"id":"C","source":"def positives(values):\n    return [x for x in values if x >= 0]","expected":"Рядок 2. Функція positives включає нуль, хоча назва означає додатні значення."},
+  {"id":"D","source":"def read_text(path):\n    stream = open(path, encoding='utf-8')\n    return stream.read()","expected":"Рядок 2 або 3. Файл слід закривати через контекстний менеджер."},
+  {"id":"E","source":"def area(width: float, height: float) -> float:\n    return width * height","expected":"За звичайного контракту добутку явної помилки немає. Обмеження для від’ємних значень можливе лише як уточнення вимог."}
+]
